@@ -5868,3 +5868,186 @@
 2026-12-14 12:39:38,724 - INFO - Download process completed.
 2026-12-14 12:39:38,724 - INFO - Application finished successfully.
 2026-12-14 12:39:38,724 - INFO - Total runtime: 0 minutes 32.29 seconds
+2026-12-21 04:09:17,217 - INFO - Starting Licensing Board Scraper Application
+2026-12-21 04:09:17,217 - INFO - Initializing Scraper Service...
+2026-12-21 04:09:17,217 - INFO - Fetching https://www.boston.gov/departments/licensing-board/licensing-board-information-and-members...
+2026-12-21 04:09:18,613 - INFO - Parsing links...
+2026-12-21 04:09:18,691 - INFO - Saving 459 video links to /home/runner/work/boston-liquor-license-tracker/boston-liquor-license-tracker/scraper/scrape/data/hearing_video_links.json...
+2026-12-21 04:09:18,693 - INFO - Saved data to /home/runner/work/boston-liquor-license-tracker/boston-liquor-license-tracker/scraper/scrape/data/hearing_video_links.json
+2026-12-21 04:09:18,693 - INFO - Extracting dates...
+2026-12-21 04:09:18,695 - INFO - Saving 161 minutes links...
+2026-12-21 04:09:18,696 - INFO - Saved data to /home/runner/work/boston-liquor-license-tracker/boston-liquor-license-tracker/scraper/scrape/data/voting_minutes_links.json
+2026-12-21 04:09:18,696 - INFO - Link stats:
+2026-12-21 04:09:18,696 - INFO - total_links: 678
+2026-12-21 04:09:18,696 - INFO - client_side_links: 16
+2026-12-21 04:09:18,696 - INFO - excluded_links: 42
+2026-12-21 04:09:18,696 - INFO - video_links: 459
+2026-12-21 04:09:18,696 - INFO - minutes_links: 161
+2026-12-21 04:09:18,697 - INFO - Stats logged to /home/runner/work/boston-liquor-license-tracker/boston-liquor-license-tracker/scraper/scrape/data/link_stats_log.csv
+2026-12-21 04:09:18,697 - INFO - Scraping completed.
+2026-12-21 04:09:18,697 - INFO - Initializing Downloader Service with download_dir: ./data/voting_minutes_pdfs
+2026-12-21 04:09:18,697 - INFO - Starting download process...
+2026-12-21 04:09:19,117 - INFO - Saved voting_minutes_2026-01-08_v33.pdf
+2026-12-21 04:09:19,262 - INFO - Saved voting_minutes_2026-01-29_v33.pdf
+2026-12-21 04:09:19,846 - INFO - Saved voting_minutes_2026-02-12_v33.pdf
+2026-12-21 04:09:20,613 - INFO - Saved voting_minutes_2026-03-05_v33.pdf
+2026-12-21 04:09:21,154 - INFO - Saved voting_minutes_2026-03-26_v31.pdf
+2026-12-21 04:09:21,291 - INFO - Saved voting_minutes_2026-04-09_v29.pdf
+2026-12-21 04:09:21,424 - INFO - Saved voting_minutes_2026-04-30_v26.pdf
+2026-12-21 04:09:21,606 - INFO - Saved voting_minutes_2026-05-07_v25.pdf
+2026-12-21 04:09:21,728 - INFO - Saved voting_minutes_2026-05-21_v23.pdf
+2026-12-21 04:09:21,950 - INFO - Saved voting_minutes_2026-06-04_v22.pdf
+2026-12-21 04:09:22,195 - INFO - Saved voting_minutes_2026-06-25_v19.pdf
+2026-12-21 04:09:22,523 - INFO - Saved voting_minutes_2026-07-16_v16.pdf
+2026-12-21 04:09:22,823 - INFO - Saved voting_minutes_2026-08-06_v13.pdf
+2026-12-21 04:09:22,996 - INFO - Saved voting_minutes_2026-08-18_v11.pdf
+2026-12-21 04:09:23,201 - INFO - Saved voting_minutes_2026-08-27_v10.pdf
+2026-12-21 04:09:23,358 - INFO - Saved voting_minutes_2026-09-03_v10.pdf
+2026-12-21 04:09:23,503 - INFO - Saved voting_minutes_2026-09-24_v8.pdf
+2026-12-21 04:09:23,702 - INFO - Saved voting_minutes_2026-10-15_v6.pdf
+2026-12-21 04:09:23,995 - INFO - Saved voting_minutes_2026-10-29_v4.pdf
+2026-12-21 04:09:24,456 - INFO - Saved voting_minutes_2026-11-19_v2.pdf
+2026-12-21 04:09:24,758 - INFO - Saved voting_minutes_2026-12-10.pdf
+2026-12-21 04:09:24,886 - INFO - Saved voting_minutes_2025-01-09_v33.pdf
+2026-12-21 04:09:25,001 - INFO - Saved voting_minutes_2025-01-16_v33.pdf
+2026-12-21 04:09:25,130 - INFO - Saved voting_minutes_2025-01-23_v33.pdf
+2026-12-21 04:09:25,587 - INFO - Saved voting_minutes_2025-02-13_v33.pdf
+2026-12-21 04:09:25,775 - INFO - Saved voting_minutes_2025-02-27_v33.pdf
+2026-12-21 04:09:25,896 - INFO - Saved voting_minutes_2025-03-06_v33.pdf
+2026-12-21 04:09:26,489 - INFO - Saved voting_minutes_2025-03-27_v33.pdf
+2026-12-21 04:09:26,604 - INFO - Saved voting_minutes_2025-04-03_v33.pdf
+2026-12-21 04:09:26,790 - INFO - Saved voting_minutes_2025-04-17_v33.pdf
+2026-12-21 04:09:26,920 - INFO - Saved voting_minutes_2025-05-01_v33.pdf
+2026-12-21 04:09:27,049 - INFO - Saved voting_minutes_2025-05-15_v33.pdf
+2026-12-21 04:09:27,171 - INFO - Saved voting_minutes_2025-05-29_v33.pdf
+2026-12-21 04:09:27,299 - INFO - Saved voting_minutes_2025-06-05_v33.pdf
+2026-12-21 04:09:27,476 - INFO - Saved voting_minutes_2025-06-26_v33.pdf
+2026-12-21 04:09:27,599 - INFO - Saved voting_minutes_2025-07-17_v33.pdf
+2026-12-21 04:09:28,040 - INFO - Saved voting_minutes_2025-07-31_v33.pdf
+2026-12-21 04:09:28,178 - INFO - Saved voting_minutes_2025-08-07_v33.pdf
+2026-12-21 04:09:28,310 - INFO - Saved voting_minutes_2025-08-28_v33.pdf
+2026-12-21 04:09:28,510 - INFO - Saved voting_minutes_2025-09-18_v33.pdf
+2026-12-21 04:09:28,634 - INFO - Saved voting_minutes_2025-10-23_v33.pdf
+2026-12-21 04:09:29,263 - INFO - Saved voting_minutes_yyyy-11-06_v27.pdf
+2026-12-21 04:09:29,894 - INFO - Saved voting_minutes_yyyy-11-20_v27.pdf
+2026-12-21 04:09:30,091 - INFO - Saved voting_minutes_2025-12-04_v33.pdf
+2026-12-21 04:09:30,300 - INFO - Saved voting_minutes_2025-12-18_v33.pdf
+2026-12-21 04:09:30,479 - INFO - Saved voting_minutes_2024-01-04_v33.pdf
+2026-12-21 04:09:30,615 - INFO - Saved voting_minutes_2024-02-01_v33.pdf
+2026-12-21 04:09:30,729 - INFO - Saved voting_minutes_2024-02-08_v33.pdf
+2026-12-21 04:09:30,883 - INFO - Saved voting_minutes_2024-02-29_v33.pdf
+2026-12-21 04:09:31,021 - INFO - Saved voting_minutes_2024-03-07_v33.pdf
+2026-12-21 04:09:31,138 - INFO - Saved voting_minutes_2024-03-28_v33.pdf
+2026-12-21 04:09:31,393 - INFO - Saved voting_minutes_2024-04-04_v33.pdf
+2026-12-21 04:09:31,544 - INFO - Saved voting_minutes_2024-04-25_v33.pdf
+2026-12-21 04:09:31,688 - INFO - Saved voting_minutes_2024-05-01_v33.pdf
+2026-12-21 04:09:31,819 - INFO - Saved voting_minutes_2024-05-23_v33.pdf
+2026-12-21 04:09:31,956 - INFO - Saved voting_minutes_2024-06-06_v33.pdf
+2026-12-21 04:09:32,136 - INFO - Saved voting_minutes_2024-06-26_v33.pdf
+2026-12-21 04:09:32,312 - INFO - Saved voting_minutes_2024-07-11_v33.pdf
+2026-12-21 04:09:32,797 - INFO - Saved voting_minutes_2024-08-01_v33.pdf
+2026-12-21 04:09:32,923 - INFO - Saved voting_minutes_2024-08-08_v33.pdf
+2026-12-21 04:09:33,204 - INFO - Saved voting_minutes_2024-08-22_v33.pdf
+2026-12-21 04:09:33,336 - INFO - Saved voting_minutes_2024-09-12_v33.pdf
+2026-12-21 04:09:33,461 - INFO - Saved voting_minutes_2024-09-26_v33.pdf
+2026-12-21 04:09:33,586 - INFO - Saved voting_minutes_2024-10-17_v33.pdf
+2026-12-21 04:09:33,725 - INFO - Saved voting_minutes_2024-10-31_v33.pdf
+2026-12-21 04:09:33,919 - INFO - Saved voting_minutes_2024-11-14_v33.pdf
+2026-12-21 04:09:34,049 - INFO - Saved voting_minutes_2024-11-21_v33.pdf
+2026-12-21 04:09:34,162 - INFO - Saved voting_minutes_2024-12-12_v33.pdf
+2026-12-21 04:09:34,349 - INFO - Saved voting_minutes_2023-01-05_v33.pdf
+2026-12-21 04:09:34,474 - INFO - Saved voting_minutes_2023-01-25_v33.pdf
+2026-12-21 04:09:34,609 - INFO - Saved voting_minutes_2023-02-02_v33.pdf
+2026-12-21 04:09:34,741 - INFO - Saved voting_minutes_2023-02-16_v33.pdf
+2026-12-21 04:09:34,877 - INFO - Saved voting_minutes_2023-03-08_v33.pdf
+2026-12-21 04:09:35,010 - INFO - Saved voting_minutes_2023-03-30_v33.pdf
+2026-12-21 04:09:35,159 - INFO - Saved voting_minutes_2023-04-06_v33.pdf
+2026-12-21 04:09:35,287 - INFO - Saved voting_minutes_2023-04-27_v33.pdf
+2026-12-21 04:09:35,415 - INFO - Saved voting_minutes_2023-05-04_v33.pdf
+2026-12-21 04:09:35,548 - INFO - Saved voting_minutes_2023-05-25_v33.pdf
+2026-12-21 04:09:35,810 - INFO - Saved voting_minutes_2023-06-08_v33.pdf
+2026-12-21 04:09:36,015 - INFO - Saved voting_minutes_2023-06-29_v33.pdf
+2026-12-21 04:09:36,151 - INFO - Saved voting_minutes_2023-07-20_v33.pdf
+2026-12-21 04:09:36,330 - INFO - Saved voting_minutes_2023-08-17_v33.pdf
+2026-12-21 04:09:36,644 - INFO - Saved voting_minutes_2023-09-14_v33.pdf
+2026-12-21 04:09:36,760 - INFO - Saved voting_minutes_2023-09-28_v33.pdf
+2026-12-21 04:09:36,898 - INFO - Saved voting_minutes_2023-10-04_v33.pdf
+2026-12-21 04:09:37,026 - INFO - Saved voting_minutes_2023-10-26_v33.pdf
+2026-12-21 04:09:37,140 - INFO - Saved voting_minutes_2023-11-02_v33.pdf
+2026-12-21 04:09:37,279 - INFO - Saved voting_minutes_2023-11-16_v33.pdf
+2026-12-21 04:09:37,397 - INFO - Saved voting_minutes_2023-12-14_v33.pdf
+2026-12-21 04:09:37,538 - INFO - Saved voting_minutes_2022-01-06_v33.pdf
+2026-12-21 04:09:37,670 - INFO - Saved voting_minutes_2022-01-20_v33.pdf
+2026-12-21 04:09:37,805 - INFO - Saved voting_minutes_2022-01-27_v33.pdf
+2026-12-21 04:09:37,965 - INFO - Saved voting_minutes_2022-02-03_v33.pdf
+2026-12-21 04:09:38,140 - INFO - Saved voting_minutes_2022-02-17_v33.pdf
+2026-12-21 04:09:38,268 - INFO - Saved voting_minutes_2022-03-03_v33.pdf
+2026-12-21 04:09:38,401 - INFO - Saved voting_minutes_2022-03-24_v33.pdf
+2026-12-21 04:09:38,968 - INFO - Saved voting_minutes_2022-04-07_v33.pdf
+2026-12-21 04:09:39,110 - INFO - Saved voting_minutes_2022-04-28_v33.pdf
+2026-12-21 04:09:39,308 - INFO - Saved voting_minutes_2022-05-05_v33.pdf
+2026-12-21 04:09:39,442 - INFO - Saved voting_minutes_2022-05-26_v33.pdf
+2026-12-21 04:09:39,592 - INFO - Saved voting_minutes_2022-06-08_v33.pdf
+2026-12-21 04:09:39,726 - INFO - Saved voting_minutes_2022-06-30_v33.pdf
+2026-12-21 04:09:39,868 - INFO - Saved voting_minutes_2022-07-14_v33.pdf
+2026-12-21 04:09:39,998 - INFO - Saved voting_minutes_2022-07-28_v33.pdf
+2026-12-21 04:09:40,166 - INFO - Saved voting_minutes_2022-08-04_v33.pdf
+2026-12-21 04:09:40,344 - INFO - Saved voting_minutes_2022-08-25_v33.pdf
+2026-12-21 04:09:40,456 - INFO - Saved voting_minutes_2022-09-15_v33.pdf
+2026-12-21 04:09:40,613 - INFO - Saved voting_minutes_2022-09-29_v33.pdf
+2026-12-21 04:09:40,756 - INFO - Saved voting_minutes_2022-10-06_v33.pdf
+2026-12-21 04:09:40,891 - INFO - Saved voting_minutes_2022-10-26_v33.pdf
+2026-12-21 04:09:41,026 - INFO - Saved voting_minutes_2022-11-03_v33.pdf
+2026-12-21 04:09:41,168 - INFO - Saved voting_minutes_2022-11-17_v33.pdf
+2026-12-21 04:09:41,310 - INFO - Saved voting_minutes_2022-12-15_v33.pdf
+2026-12-21 04:09:41,437 - INFO - Saved voting_minutes_2021-01-21_v33.pdf
+2026-12-21 04:09:41,559 - INFO - Saved voting_minutes_2021-01-28_v33.pdf
+2026-12-21 04:09:41,716 - INFO - Saved voting_minutes_2021-02-04_v33.pdf
+2026-12-21 04:09:41,844 - INFO - Saved voting_minutes_2021-02-25_v33.pdf
+2026-12-21 04:09:41,990 - INFO - Saved voting_minutes_2021-03-04_v33.pdf
+2026-12-21 04:09:42,129 - INFO - Saved voting_minutes_2021-04-01_v33.pdf
+2026-12-21 04:09:42,265 - INFO - Saved voting_minutes_yyyy-mm-dd_v33.pdf
+2026-12-21 04:09:42,569 - INFO - Saved voting_minutes_2021-04-08_v33.pdf
+2026-12-21 04:09:42,688 - INFO - Duplicate content - matches voting_minutes_yyyy-mm-dd_v33.pdf
+2026-12-21 04:09:42,811 - INFO - Saved voting_minutes_2021-04-20_v33.pdf
+2026-12-21 04:09:42,946 - INFO - Saved voting_minutes_2021-04-29_v33.pdf
+2026-12-21 04:09:43,101 - INFO - Saved voting_minutes_2021-05-06_v33.pdf
+2026-12-21 04:09:43,291 - INFO - Saved voting_minutes_2021-05-27_v33.pdf
+2026-12-21 04:09:43,403 - INFO - Saved voting_minutes_2021-06-03_v33.pdf
+2026-12-21 04:09:43,549 - INFO - Saved voting_minutes_2021-06-24_v33.pdf
+2026-12-21 04:09:43,663 - INFO - Saved voting_minutes_2021-07-01_v33.pdf
+2026-12-21 04:09:43,950 - INFO - Saved voting_minutes_2021-07-29_v33.pdf
+2026-12-21 04:09:44,100 - INFO - Saved voting_minutes_2021-08-09_v33.pdf
+2026-12-21 04:09:44,300 - INFO - Saved voting_minutes_2021-08-26_v33.pdf
+2026-12-21 04:09:44,508 - INFO - Saved voting_minutes_2021-09-02_v33.pdf
+2026-12-21 04:09:44,627 - INFO - Saved voting_minutes_2021-09-30_v33.pdf
+2026-12-21 04:09:44,833 - INFO - Saved voting_minutes_2021-10-07_v33.pdf
+2026-12-21 04:09:44,983 - INFO - Saved voting_minutes_2021-10-28_v33.pdf
+2026-12-21 04:09:45,197 - INFO - Saved voting_minutes_2021-11-04_v33.pdf
+2026-12-21 04:09:45,322 - INFO - Saved voting_minutes_2021-11-18_v33.pdf
+2026-12-21 04:09:45,462 - INFO - Saved voting_minutes_2021-12-02_v33.pdf
+2026-12-21 04:09:45,585 - INFO - Saved voting_minutes_2021-12-16_v33.pdf
+2026-12-21 04:09:45,716 - INFO - Saved voting_minutes_2020-12-23_v33.pdf
+2026-12-21 04:09:45,841 - INFO - Saved voting_minutes_2020-12-03_v33.pdf
+2026-12-21 04:09:45,997 - INFO - Saved voting_minutes_2020-11-05_v33.pdf
+2026-12-21 04:09:46,132 - INFO - Saved voting_minutes_2020-10-29_v33.pdf
+2026-12-21 04:09:46,256 - INFO - Saved voting_minutes_2020-10-08_v33.pdf
+2026-12-21 04:09:46,373 - INFO - Saved voting_minutes_2020-10-01_v33.pdf
+2026-12-21 04:09:46,502 - INFO - Saved voting_minutes_2020-09-17_v33.pdf
+2026-12-21 04:09:46,667 - INFO - Saved voting_minutes_2020-09-10_v33.pdf
+2026-12-21 04:09:46,795 - INFO - Duplicate content - matches voting_minutes_2020-09-10_v33.pdf
+2026-12-21 04:09:46,904 - INFO - Saved voting_minutes_2020-08-20_v33.pdf
+2026-12-21 04:09:47,025 - INFO - Saved voting_minutes_2020-08-13_v33.pdf
+2026-12-21 04:09:47,296 - INFO - Saved voting_minutes_2020-07-30_v33.pdf
+2026-12-21 04:09:47,411 - INFO - Saved voting_minutes_2020-07-16_v33.pdf
+2026-12-21 04:09:47,526 - INFO - Saved voting_minutes_2020-06-04_v33.pdf
+2026-12-21 04:09:47,653 - INFO - Saved voting_minutes_2020-05-28_v33.pdf
+2026-12-21 04:09:47,880 - INFO - Saved voting_minutes_2020-05-21_v33.pdf
+2026-12-21 04:09:48,089 - INFO - Saved voting_minutes_2020-05-14_v33.pdf
+2026-12-21 04:09:48,211 - INFO - Saved voting_minutes_2020-05-07_v33.pdf
+2026-12-21 04:09:48,348 - INFO - Saved voting_minutes_2020-04-23_v33.pdf
+2026-12-21 04:09:48,479 - INFO - Saved voting_minutes_2020-04-30_v33.pdf
+2026-12-21 04:09:48,957 - ERROR - Failed to download https://boston.justfoia.com/publicportal/home/newrequest: 403 Client Error: Forbidden for url: https://boston.justfoia.com/publicportal/home/newrequest
+2026-12-21 04:09:48,959 - INFO - Download process completed.
+2026-12-21 04:09:48,959 - INFO - Application finished successfully.
+2026-12-21 04:09:48,959 - INFO - Total runtime: 0 minutes 31.74 seconds
